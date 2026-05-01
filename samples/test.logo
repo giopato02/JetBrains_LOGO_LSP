@@ -1,0 +1,20 @@
+; Sample LOGO program — used to smoke-test the LSP server end-to-end.
+; LSP4IJ should match this file via the *.logo pattern, send didOpen with
+; languageId "logo", and route subsequent requests to LogoLanguageServer.
+
+TO SQUARE :SIDE
+  REPEAT 4 [
+    FORWARD :SIDE
+    RIGHT 90
+  ]
+END
+
+TO FLOWER :SIZE :PETALS
+  REPEAT :PETALS [
+    SQUARE :SIZE
+    RIGHT 360 / :PETALS
+  ]
+END
+
+CLEARSCREEN
+FLOWER 50 12

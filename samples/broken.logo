@@ -1,0 +1,16 @@
+; Intentionally broken — exercises the diagnostics feature.
+; Open this in IntelliJ with the LOGO LSP server attached and you should
+; see red squiggles for the Errors and yellow ones for the Warning.
+
+TO SQUARE :SIDE
+  REPEAT 4 [
+    FORWARD :SIDE
+    RIGHT 90
+  ]
+; (no END — the parser flags this as Error)
+
+FROBNICATE 5
+; ^ Unknown procedure — Error.
+
+FORWARD :NOT_A_PARAM
+; ^ Unresolved variable (no enclosing procedure) — Warning.

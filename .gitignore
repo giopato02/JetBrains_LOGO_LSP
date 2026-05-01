@@ -5,10 +5,9 @@ build/
 !**/src/test/**/build/
 
 ### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
+# Ignoring all of .idea — files like LanguageServersSettings.xml carry
+# user-specific UUIDs and absolute paths that don't belong in a public repo.
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -43,3 +42,6 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Claude Code ###
+.claude/
